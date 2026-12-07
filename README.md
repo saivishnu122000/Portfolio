@@ -30,4 +30,3 @@ With uv instead: `uv run --with-requirements requirements.txt app.py`
 
 ## Notes
 - Default model `llama-3.3-70b-versatile`; change with `GROQ_MODEL`. If you hit rate limits, try `llama-3.1-8b-instant`.
-- The MCP server and A2A guide agent were not in the uploaded files, so the tools and local guide run in-process here.
