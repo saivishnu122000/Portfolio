@@ -3,7 +3,7 @@
 Personal portfolio website for **Vishnu Sai K**.
 
 ## Live Site
-- [View Portfolio](https://saivishnu122000.github.io/Portfolio/)
+- [View Portfolio](https://saivishnu122000.github.io/Portfolio/index.html)
 
 ## Files
 - `index.html` — Single-page portfolio site
